@@ -1,0 +1,39 @@
+body{
+    background-color: rgb(71, 71, 145);
+}
+
+h1, h3{
+    color: rgb(206, 206, 243);
+}
+
+#board{
+    z-index: 1;
+    max-width: 600px;
+    
+    
+    
+}
+
+#board > img{
+    cursor: pointer;
+    width: 22vw;
+    max-width: 150px;
+    border-radius: 20px;    
+}
+
+#board > img:hover{
+    filter: brightness(0.5);
+}
+
+
+
+
+
+.disabled{
+    pointer-events: none;
+    cursor: not-allowed;
+  
+}
+
+
+
